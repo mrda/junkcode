@@ -103,6 +103,13 @@ if [ "${OSTYPE}" = "Red Hat" ]; then
     update_dnf
     update_flatpak
 #    update_snap  # ...even though this isn't really a thing on Red Hat
+
+    # Now for some application specific updates, like things installed
+    # outside package management
+    if is_available opencode ; then
+        opencode update &> /dev/null
+    fi
+
 else
     echo "You're not using a supported operating system, so I can't check for available updates"
 fi
