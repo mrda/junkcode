@@ -41,5 +41,5 @@ if __name__ == "__main__":
         # Already in alpha order, now sort by length
         matches.sort(key=len)
         for item in matches:
-            print item
+            print(item)
 

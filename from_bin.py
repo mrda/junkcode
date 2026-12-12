@@ -25,7 +25,7 @@ import sys
 
 def from_bin(strings):
     inp = ' '.join(strings)
-    return ''.join(chr(int(inp[i:i+8], 2)) for i in xrange(0, len(inp), 8))
+    return ''.join(chr(int(inp[i:i+8], 2)) for i in range(0, len(inp), 8))
 
 if __name__ == "__main__":
-    print from_bin(sys.argv[1:])
+    print(from_bin(sys.argv[1:]))
